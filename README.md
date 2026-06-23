@@ -1,4 +1,3 @@
-# loon-apple-intelligence-rules
 # Apple Intelligence Loon Rules
 
 Personal Loon remote rule list for Apple Intelligence, Siri and Private Cloud Compute related domains.
